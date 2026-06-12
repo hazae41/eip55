@@ -2,7 +2,7 @@
   "type": "module",
   "name": "@hazae41/eip55",
   "version": "0.0.0",
-  "description": "EIP-55 encoding for the web",
+  "description": "EIP-55 addresses for the web",
   "repository": "github:hazae41/eip55",
   "author": "hazae41",
   "scripts": {
